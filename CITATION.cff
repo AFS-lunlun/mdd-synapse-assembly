@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "MDD synapse-assembly manuscript figure redraw scripts"
+message: "If you use these scripts or panel tables, please cite the associated manuscript."
+type: software
+license: MIT
+abstract: >-
+  R scripts that redraw manuscript Figures 1–5 and Supplementary Figures 1–4
+  from locked panel CSV tables without recomputing genetic or transcriptomic
+  statistics.
+keywords:
+  - major depressive disorder
+  - synapse assembly
+  - scientific figures
+  - ggplot2

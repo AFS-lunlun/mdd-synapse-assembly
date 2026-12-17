@@ -1,0 +1,25 @@
+# Software used to redraw manuscript figures from panel CSVs
+# Recorded for reproducibility of the plotting step only.
+# Analysis statistics are stored in data/*.csv and are not recomputed here.
+
+R (>= 4.3 recommended; tested with R 4.4 / 4.5)
+
+Required CRAN packages:
+  data.table
+  ggplot2
+  patchwork
+  ggrepel
+  scales
+  systemfonts
+  sysfonts
+  showtext
+
+Optional:
+  Gviz (Bioconductor) — not required; locus tracks are drawn with ggplot2
+
+Fonts:
+  Arial (system font; scripts fall back via showtext/systemfonts when available)
+
+Export:
+  PNG 600 dpi
+  PDF via quartz (macOS) or cairo_pdf / pdf()
